@@ -1,8 +1,23 @@
 {
   "schema": 1,
   "device": "selene",
-  "latest": "2026110801",
+  "latest": "2026122501",
   "builds": [
+    {
+      "version": "2026122501",
+      "name": "December Update",
+      "type": "r",
+      "size": 3645332771,
+      "sha256": "51a3a3f7ca14a8876f75cc4f3c71cd29577d032fd104c0b568b3833316a711bb",
+      "url": "https://huggingface.co/datasets/sabrinium0/sabriniumrom/resolve/main/selene/2026122501/SabriniumROM-2026122501-selene.zip",
+      "min_version": "2026102403",
+      "firmware_required": false,
+      "wipe_required": false,
+      "changelog": {
+        "en": "- Major performance improvements\n- LSM 4.19 kernel major updates, root is now BakaSU with SuSFS\n- New features:\n  - Face unlock\n  - Dolby Atmos on wired and Bluetooth headphones\n  - Call recording in the Phone app\n  - Double tap to wake\n  - 60/90 Hz refresh rate option\n  - Flashlight brightness levels: long press the flashlight tile\n  - Battery information page shows battery health and charge cycles\n  - microG signature spoofing support\n- Faster quick charging (up to about 18W on QC chargers) and the \"Protect battery\" charge limit works\n- Removed preinstalled bloat, including AppCloud\n- Bug fixes:\n  - Samsung Clock no longer crashes when an alarm goes off\n  - Performance boosts in apps and games work again\n  - SIM settings: APN and SIM card security open again, a disabled SIM can be turned back on\n  - Screen brightness fixed at the lowest levels\n  - Fingerprint setup shows the progress percentage\n  - Fixed missing camera sensors issue\n  - Fixed a graphics driver crash\n  - Fixed a region-related Wi-Fi issue for users in Indonesia\n  - And many improvements!",
+        "tr": "- Büyük performans iyileştirmeleri\n- LSM 4.19 kernel büyük güncellemeleri, root artık SuSFS'li BakaSU\n- Yeni özellikler:\n  - Yüz tanıma ile kilit açma\n  - Kablolu ve Bluetooth kulaklıklarda Dolby Atmos\n  - Telefon uygulamasında arama kaydı\n  - Çift dokunarak uyandırma\n  - 60/90 Hz ekran yenileme hızı seçeneği\n  - Fener parlaklık seviyeleri: fener kutucuğuna uzun bas\n  - Pil bilgisi sayfasında pil sağlığı ve şarj döngüsü sayısı\n  - microG için imza taklidi desteği\n- Daha hızlı hızlı şarj (QC şarj cihazlarında yaklaşık 18W'a kadar) ve \"Pili koru\" şarj sınırı çalışıyor\n- AppCloud dahil önceden yüklü gereksiz uygulamalar kaldırıldı\n- Hata düzeltmeleri:\n  - Samsung Saat alarm çaldığında artık çökmüyor\n  - Uygulama ve oyunlardaki performans artırımı yeniden çalışıyor\n  - SIM ayarları: APN ve SIM kart güvenliği yeniden açılıyor, kapatılan SIM tekrar açılabiliyor\n  - En düşük seviyelerdeki ekran parlaklığı düzeltildi\n  - Parmak izi eklerken ilerleme yüzdesi görünüyor\n  - Eksik kamera sensörleri sorunu düzeltildi\n  - Bir grafik sürücüsü çökmesi düzeltildi\n  - Endonezya'daki kullanıcılar için bölgeye bağlı Wi-Fi sorunu düzeltildi\n  - Ve daha birçok iyileştirme!"
+      }
+    },
     {
       "version": "2026110801",
       "name": "Recovery update",
@@ -31,21 +46,6 @@
       "changelog": {
         "en": "November Update\n- Performance and stability improvements\n- LSM 4.19 kernel major updates\n- SUSFS supported.\n- Bug fixes:\n  - A Samsung service no longer crashes on every boot\n  - Battery temperature is read correctly\n  - Leftover fingerprint app from another sensor removed\n  - Unused Samsung background services stopped (fewer wakeups, better battery)",
         "tr": "Kasım Güncellemesi\n- Performans ve kararlılık iyileştirmeleri\n- LSM 4.19 kernel büyük güncellemesi\n- SUSFS destekleniyor.\n- Hata düzeltmeleri:\n  - Bir Samsung servisi artık her açılışta çökmüyor\n  - Pil sıcaklığı doğru okunuyor\n  - Başka bir sensörden kalan parmak izi uygulaması kaldırıldı\n  - Kullanılmayan Samsung arka plan servisleri durduruldu (daha az uyanma, daha iyi pil)"
-      }
-    },
-    {
-      "version": "2026102503",
-      "name": "Charging fix 2",
-      "type": "r",
-      "size": 46054484,
-      "sha256": "9a9a071e1035fa013f70350ae3a0b522611b3ab86edfed9d59aa5b507539f269",
-      "url": "https://huggingface.co/datasets/sabrinium0/sabriniumrom/resolve/main/selene/2026102503/SabriniumROM-2026102503-selene.zip",
-      "min_version": "2026102403",
-      "firmware_required": false,
-      "wipe_required": false,
-      "changelog": {
-        "en": "- Charging now works on phones with the second charger chip (SMB1351). Before this update those phones did not charge at all\n- One kernel now supports both charger chips, so the same update is safe for every phone\n- Small update: only the kernel is replaced, your apps and data stay untouched",
-        "tr": "- İkinci şarj çipine (SMB1351) sahip telefonlarda şarj artık çalışıyor. Bu güncellemeden önce o telefonlar hiç şarj olmuyordu\n- Tek kernel artık iki şarj çipini de destekliyor; aynı güncelleme her telefon için güvenli\n- Küçük güncelleme: yalnızca kernel değişiyor, uygulamalarınız ve verileriniz olduğu gibi kalıyor"
       }
     }
   ],
